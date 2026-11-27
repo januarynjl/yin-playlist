@@ -598,7 +598,7 @@
   "createTime" : 1742046473000,
   "updateTime" : 1793717961000,
   "sumCount" : 4,
-  "isHot" : 1,
+  "isHot" : 0,
   "isNew" : 0
 }, {
   "id" : null,
@@ -720,10 +720,10 @@
   "sPre" : "B",
   "sUpDown" : "-1",
   "aCount" : 1,
-  "bCount" : 0,
+  "bCount" : 1,
   "createTime" : 1742046473000,
   "updateTime" : 1739713329000,
-  "sumCount" : 1,
+  "sumCount" : 2,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -1084,10 +1084,10 @@
   "sPre" : "B",
   "sUpDown" : "1",
   "aCount" : 0,
-  "bCount" : 2,
+  "bCount" : 3,
   "createTime" : 1742046473000,
   "updateTime" : 1748422819000,
-  "sumCount" : 2,
+  "sumCount" : 3,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -1256,7 +1256,7 @@
   "createTime" : 1742046473000,
   "updateTime" : 1793890807000,
   "sumCount" : 9,
-  "isHot" : 3,
+  "isHot" : 1,
   "isNew" : 0
 }, {
   "id" : null,
@@ -2064,10 +2064,10 @@
   "sPre" : "D",
   "sUpDown" : "0",
   "aCount" : 3,
-  "bCount" : 4,
+  "bCount" : 5,
   "createTime" : 1742046473000,
   "updateTime" : 1789305971000,
-  "sumCount" : 7,
+  "sumCount" : 8,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -2204,10 +2204,10 @@
   "sPre" : "D",
   "sUpDown" : "0",
   "aCount" : 1,
-  "bCount" : 0,
+  "bCount" : 1,
   "createTime" : 1783161437000,
   "updateTime" : 1786629587000,
-  "sumCount" : 1,
+  "sumCount" : 2,
   "isHot" : 0,
   "isNew" : 1
 }, {
@@ -2483,12 +2483,12 @@
   "sSign" : "悲伤情歌",
   "sPre" : "D",
   "sUpDown" : "-2",
-  "aCount" : 1,
+  "aCount" : 2,
   "bCount" : 0,
   "createTime" : 1773225891000,
-  "updateTime" : 1788618459000,
-  "sumCount" : 1,
-  "isHot" : 0,
+  "updateTime" : 1795355308000,
+  "sumCount" : 2,
+  "isHot" : 1,
   "isNew" : 0
 }, {
   "id" : null,
@@ -2642,7 +2642,7 @@
   "createTime" : 1773225891000,
   "updateTime" : 1793544007000,
   "sumCount" : 5,
-  "isHot" : 1,
+  "isHot" : 0,
   "isNew" : 0
 }, {
   "id" : null,
@@ -3972,7 +3972,7 @@
   "createTime" : 1742046473000,
   "updateTime" : 1793629544000,
   "sumCount" : 5,
-  "isHot" : 1,
+  "isHot" : 0,
   "isNew" : 0
 }, {
   "id" : null,
@@ -4290,10 +4290,10 @@
   "sPre" : "J",
   "sUpDown" : "-1",
   "aCount" : 0,
-  "bCount" : 0,
+  "bCount" : 1,
   "createTime" : 1764150474000,
   "updateTime" : null,
-  "sumCount" : 0,
+  "sumCount" : 1,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -4322,7 +4322,7 @@
   "createTime" : 1742046473000,
   "updateTime" : 1792591274000,
   "sumCount" : 5,
-  "isHot" : 2,
+  "isHot" : 0,
   "isNew" : 0
 }, {
   "id" : null,
@@ -4850,10 +4850,10 @@
   "sPre" : "K",
   "sUpDown" : "0",
   "aCount" : 6,
-  "bCount" : 7,
+  "bCount" : 10,
   "createTime" : 1742046473000,
   "updateTime" : 1755787846000,
-  "sumCount" : 13,
+  "sumCount" : 16,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -5130,10 +5130,10 @@
   "sPre" : "L",
   "sUpDown" : "-2",
   "aCount" : 0,
-  "bCount" : 4,
+  "bCount" : 5,
   "createTime" : 1764150474000,
   "updateTime" : null,
-  "sumCount" : 4,
+  "sumCount" : 5,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -5717,12 +5717,12 @@
   "sSign" : "古风国风",
   "sPre" : "M",
   "sUpDown" : "-1",
-  "aCount" : 0,
+  "aCount" : 1,
   "bCount" : 1,
   "createTime" : 1742046473000,
-  "updateTime" : null,
-  "sumCount" : 1,
-  "isHot" : 0,
+  "updateTime" : 1795355308000,
+  "sumCount" : 2,
+  "isHot" : 1,
   "isNew" : 0
 }, {
   "id" : null,
@@ -8028,10 +8028,10 @@
   "sPre" : "S",
   "sUpDown" : "-1",
   "aCount" : 2,
-  "bCount" : 1,
+  "bCount" : 2,
   "createTime" : 1773225891000,
   "updateTime" : 1783866096000,
-  "sumCount" : 3,
+  "sumCount" : 4,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -9400,10 +9400,10 @@
   "sPre" : "T",
   "sUpDown" : "0",
   "aCount" : 0,
-  "bCount" : 5,
+  "bCount" : 6,
   "createTime" : 1742046473000,
   "updateTime" : 1749472453000,
-  "sumCount" : 5,
+  "sumCount" : 6,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -10030,10 +10030,10 @@
   "sPre" : "W",
   "sUpDown" : "0",
   "aCount" : 0,
-  "bCount" : 3,
+  "bCount" : 4,
   "createTime" : 1783161437000,
   "updateTime" : null,
-  "sumCount" : 3,
+  "sumCount" : 4,
   "isHot" : 0,
   "isNew" : 1
 }, {
@@ -10118,7 +10118,7 @@
   "createTime" : 1742046473000,
   "updateTime" : 1793544007000,
   "sumCount" : 1,
-  "isHot" : 1,
+  "isHot" : 0,
   "isNew" : 0
 }, {
   "id" : null,
@@ -10202,7 +10202,7 @@
   "createTime" : 1742046473000,
   "updateTime" : 1793369057000,
   "sumCount" : 5,
-  "isHot" : 1,
+  "isHot" : 0,
   "isNew" : 0
 }, {
   "id" : null,
@@ -10785,12 +10785,12 @@
   "sSign" : "悲伤情歌",
   "sPre" : "X",
   "sUpDown" : "-2",
-  "aCount" : 0,
+  "aCount" : 1,
   "bCount" : 0,
   "createTime" : 1742046473000,
-  "updateTime" : null,
-  "sumCount" : 0,
-  "isHot" : 0,
+  "updateTime" : 1795443841000,
+  "sumCount" : 1,
+  "isHot" : 1,
   "isNew" : 0
 }, {
   "id" : null,
@@ -10874,7 +10874,7 @@
   "createTime" : 1744712868000,
   "updateTime" : 1792591274000,
   "sumCount" : 9,
-  "isHot" : 2,
+  "isHot" : 0,
   "isNew" : 0
 }, {
   "id" : null,
@@ -10968,10 +10968,10 @@
   "sPre" : "X",
   "sUpDown" : "0",
   "aCount" : 3,
-  "bCount" : 4,
+  "bCount" : 5,
   "createTime" : 1783161437000,
   "updateTime" : 1786716215000,
-  "sumCount" : 7,
+  "sumCount" : 8,
   "isHot" : 0,
   "isNew" : 1
 }, {
@@ -11444,10 +11444,10 @@
   "sPre" : "X",
   "sUpDown" : "0",
   "aCount" : 6,
-  "bCount" : 2,
+  "bCount" : 3,
   "createTime" : 1742046473000,
   "updateTime" : 1779282367000,
-  "sumCount" : 8,
+  "sumCount" : 9,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -11793,12 +11793,12 @@
   "sSign" : "温柔治愈",
   "sPre" : "X",
   "sUpDown" : "3",
-  "aCount" : 0,
+  "aCount" : 1,
   "bCount" : 2,
   "createTime" : 1773225891000,
-  "updateTime" : null,
-  "sumCount" : 2,
-  "isHot" : 0,
+  "updateTime" : 1795443841000,
+  "sumCount" : 3,
+  "isHot" : 1,
   "isNew" : 0
 }, {
   "id" : null,
@@ -11961,12 +11961,12 @@
   "sSign" : "温柔治愈",
   "sPre" : "Y",
   "sUpDown" : "0",
-  "aCount" : 3,
+  "aCount" : 4,
   "bCount" : 3,
   "createTime" : 1742046473000,
-  "updateTime" : 1767250276000,
-  "sumCount" : 6,
-  "isHot" : 0,
+  "updateTime" : 1795701693000,
+  "sumCount" : 7,
+  "isHot" : 1,
   "isNew" : 0
 }, {
   "id" : null,
@@ -12675,12 +12675,12 @@
   "sSign" : "悲伤情歌",
   "sPre" : "Y",
   "sUpDown" : "0",
-  "aCount" : 0,
+  "aCount" : 1,
   "bCount" : 1,
   "createTime" : 1755758165000,
-  "updateTime" : null,
-  "sumCount" : 1,
-  "isHot" : 0,
+  "updateTime" : 1795355308000,
+  "sumCount" : 2,
+  "isHot" : 1,
   "isNew" : 0
 }, {
   "id" : null,
@@ -13613,12 +13613,12 @@
   "sSign" : "温柔治愈",
   "sPre" : "Z",
   "sUpDown" : "0",
-  "aCount" : 8,
+  "aCount" : 9,
   "bCount" : 0,
   "createTime" : 1742046473000,
-  "updateTime" : 1789566881000,
-  "sumCount" : 8,
-  "isHot" : 0,
+  "updateTime" : 1795355308000,
+  "sumCount" : 9,
+  "isHot" : 1,
   "isNew" : 0
 }, {
   "id" : null,
@@ -13698,10 +13698,10 @@
   "sPre" : "Z",
   "sUpDown" : "1",
   "aCount" : 1,
-  "bCount" : 9,
+  "bCount" : 10,
   "createTime" : 1764150474000,
   "updateTime" : 1777701591000,
-  "sumCount" : 10,
+  "sumCount" : 11,
   "isHot" : 0,
   "isNew" : 0
 }, {
@@ -13782,10 +13782,10 @@
   "sPre" : "Z",
   "sUpDown" : "0",
   "aCount" : 0,
-  "bCount" : 0,
+  "bCount" : 1,
   "createTime" : 1742046473000,
   "updateTime" : null,
-  "sumCount" : 0,
+  "sumCount" : 1,
   "isHot" : 0,
   "isNew" : 0
 }, {
