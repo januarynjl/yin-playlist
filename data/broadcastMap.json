@@ -1758,6 +1758,15 @@
     "url" : "https://www.bilibili.com/video/BV1G4vsByEPR/",
     "pt" : "B"
   } ],
+  "2026-11-29" : [ {
+    "liveDate" : "2026-11-29",
+    "url" : "https://www.acfun.cn/v/ac49034560",
+    "pt" : "A"
+  }, {
+    "liveDate" : "2026-11-29",
+    "url" : "https://www.bilibili.com/video/BV1aM1yzyE9m/",
+    "pt" : "B"
+  } ],
   "2025-12-28" : [ {
     "liveDate" : "2025-12-28",
     "url" : "https://www.acfun.cn/v/ac48141143",
@@ -1765,6 +1774,15 @@
   }, {
     "liveDate" : "2025-12-28",
     "url" : "https://www.bilibili.com/video/BV1DBv6BHEwo/",
+    "pt" : "B"
+  } ],
+  "2026-11-28" : [ {
+    "liveDate" : "2026-11-28",
+    "url" : "https://www.acfun.cn/v/ac49032715",
+    "pt" : "A"
+  }, {
+    "liveDate" : "2026-11-28",
+    "url" : "https://www.bilibili.com/video/BV1TX1KzcEGH/",
     "pt" : "B"
   } ],
   "2025-12-22" : [ {
@@ -1812,6 +1830,15 @@
     "url" : "https://www.bilibili.com/video/BV17fy5zNEuf/",
     "pt" : "B"
   } ],
+  "2026-11-27" : [ {
+    "liveDate" : "2026-11-27",
+    "url" : "https://www.acfun.cn/v/ac49030546",
+    "pt" : "A"
+  }, {
+    "liveDate" : "2026-11-27",
+    "url" : "https://www.bilibili.com/video/BV15q1Kz3EVy/",
+    "pt" : "B"
+  } ],
   "2026-11-26" : [ {
     "liveDate" : "2026-11-26",
     "url" : "https://www.acfun.cn/v/ac49026832",
@@ -1842,6 +1869,15 @@
   }, {
     "liveDate" : "2026-01-19",
     "url" : "https://www.bilibili.com/video/BV1PBkeBCExr/",
+    "pt" : "B"
+  } ],
+  "2026-11-30" : [ {
+    "liveDate" : "2026-11-30",
+    "url" : "https://www.acfun.cn/v/ac49037762",
+    "pt" : "A"
+  }, {
+    "liveDate" : "2026-11-30",
+    "url" : "https://www.bilibili.com/video/BV1fY19zEEhZ/",
     "pt" : "B"
   } ],
   "2026-01-18" : [ {
@@ -1982,6 +2018,15 @@
     "url" : "https://www.acfun.cn/v/ac48096128",
     "pt" : "A"
   } ],
+  "2026-12-04" : [ {
+    "liveDate" : "2026-12-04",
+    "url" : "https://www.acfun.cn/v/ac49051271",
+    "pt" : "A"
+  }, {
+    "liveDate" : "2026-12-04",
+    "url" : "https://www.bilibili.com/video/BV1FGksz8ER3/",
+    "pt" : "B"
+  } ],
   "2025-12-19" : [ {
     "liveDate" : "2025-12-19",
     "url" : "https://www.acfun.cn/v/ac48114825",
@@ -1989,6 +2034,24 @@
   }, {
     "liveDate" : "2025-12-19",
     "url" : "https://www.bilibili.com/video/BV129qoBAEdc/",
+    "pt" : "B"
+  } ],
+  "2026-12-01" : [ {
+    "liveDate" : "2026-12-01",
+    "url" : "https://www.acfun.cn/v/ac49040711",
+    "pt" : "A"
+  }, {
+    "liveDate" : "2026-12-01",
+    "url" : "https://www.bilibili.com/video/BV1Mz1ezCEsv/",
+    "pt" : "B"
+  } ],
+  "2026-12-02" : [ {
+    "liveDate" : "2026-12-02",
+    "url" : "https://www.acfun.cn/v/ac49043687",
+    "pt" : "A"
+  }, {
+    "liveDate" : "2026-12-02",
+    "url" : "https://www.bilibili.com/video/BV1uQ1kzqESf/",
     "pt" : "B"
   } ],
   "2026-01-08" : [ {
